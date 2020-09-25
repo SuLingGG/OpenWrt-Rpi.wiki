@@ -1,5 +1,3 @@
-# [OpenWrt-Rpi Wiki](https://github.com/SuLingGG/OpenWrt-Rpi/wiki)
-
 💭Hi~ 这里是 [OpenWrt-Rpi](https://github.com/SuLingGG/OpenWrt-Rpi) 项目的官方 [Wiki](https://github.com/SuLingGG/OpenWrt-Rpi/wiki) 页面~
 
 🔎你可能要找: 
